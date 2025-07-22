@@ -65,3 +65,6 @@ group :development do
 end
 
 gem "cssbundling-rails", "~> 1.4"
+
+gem "activerecord-postgis-adapter"
+gem "rgeo"
